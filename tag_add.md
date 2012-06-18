@@ -1,5 +1,8 @@
 http://johnvanorange.com/api/tag/add
 
+### Purpose:
+Used to add tags to images
+
 ### Parameters:
 
 image _(required)_

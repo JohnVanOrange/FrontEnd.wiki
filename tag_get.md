@@ -1,5 +1,8 @@
 http://johnvanorange.com/api/tag/get
 
+### Purpose:
+List the tags for an image
+
 ### Parameters:
 
 image\_id _(required)_

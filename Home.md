@@ -1,1 +1,1 @@
-Welcome to the JohnVanOrange wiki!
+[JohnVanOrange API Information](API)

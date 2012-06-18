@@ -1,5 +1,8 @@
 http://johnvanorange.com/api/image/get
 
+### Purpose:
+Retrieve information about an image.
+
 ### Parameters:
 
 image _(required)_

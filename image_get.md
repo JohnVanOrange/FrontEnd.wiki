@@ -1,9 +1,8 @@
-# image\/get
+image/get
 
 ### Parameters:
 
 image _(required)_
-
 
 ### Values:
 

@@ -4,7 +4,7 @@ http://johnvanorange.com/api/image/addFromURL
 
 url _(required)_
 
-c_link _(optional)_
+c\_link _(optional)_
 
 ### Values:
 

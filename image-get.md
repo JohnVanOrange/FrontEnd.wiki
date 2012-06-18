@@ -1,4 +1,4 @@
-# image/get
+# image\/get
 
 ### Parameters:
 

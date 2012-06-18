@@ -1,5 +1,8 @@
 http://johnvanorange.com/api/image/addFromURL
 
+Purpose:
+Allows adding images to site from remote URL's.
+
 ### Parameters:
 
 url _(required)_

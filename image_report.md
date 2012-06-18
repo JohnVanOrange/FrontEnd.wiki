@@ -1,5 +1,8 @@
 http://johnvanorange.com/api/image/report
 
+### Purpose:
+Allows reporting of problematic images so they may undergo review.
+
 ### Parameters:
 
 id _(required)_

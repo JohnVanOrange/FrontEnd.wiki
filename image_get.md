@@ -1,4 +1,4 @@
-image/get
+http://johnvanorange.com/api/image/get
 
 ### Parameters:
 

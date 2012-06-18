@@ -1,1 +1,1 @@
-[JohnVanOrange API Information](API)
+[JohnVanOrange API Information](wiki/API)

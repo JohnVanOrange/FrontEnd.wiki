@@ -2,7 +2,7 @@ http://johnvanorange.com/api/tag/get
 
 ### Parameters:
 
-image_id _(required)_
+image\_id _(required)_
 
 ### Values:
 

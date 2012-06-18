@@ -1,6 +1,6 @@
 http://johnvanorange.com/api/image/addFromURL
 
-Purpose:
+### Purpose:
 Allows adding images to site from remote URL's.
 
 ### Parameters:

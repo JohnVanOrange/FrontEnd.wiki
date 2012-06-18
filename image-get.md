@@ -1,8 +1,10 @@
-## Parameters:
+# image/get
 
-image (required)
+### Parameters:
+
+image _(required)_
 
 
-## Values:
+### Values:
 
 image - The 6-digit id, or the filename of the image, with or without the file extension.

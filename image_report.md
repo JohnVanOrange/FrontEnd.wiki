@@ -17,4 +17,4 @@ id - Currently the images numeric ID. Eventually will be changed to the 6-digit 
 
 type - Number value representing the reason type.  There will eventually be an API call to list the reason types.
 
-reason - Free text that gives an explanation to the report.  This is optional and not currently implemented in the sites UI.
+reason - Free text that gives an explanation to the report.  This is optional and not currently implemented in the site's UI.

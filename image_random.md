@@ -5,4 +5,8 @@ Retrieves a random image id.
 
 ### Parameters:
 
-_none_
+tag _(optional)_
+
+### Values:
+
+tag - The basename of a tag. When this is provided, only images with that tag will be returned in the results.

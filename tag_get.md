@@ -6,6 +6,7 @@ List the tags for an image
 ### Parameters:
 
 value _(required)_
+
 search\_by _(optional)_
 
 ### Values:

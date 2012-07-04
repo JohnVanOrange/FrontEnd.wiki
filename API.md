@@ -8,3 +8,10 @@
 * [get](tag_get)
 * [add](tag_add)
 * [suggest](tag_suggest)
+
+### User
+* [add] (user_add)
+* [login] (user_login)
+* [logout] (user_logout)
+* [current] (user_current)
+* [get] (user_get)

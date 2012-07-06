@@ -2,6 +2,7 @@
 * [get](image_get)
 * [random](image_random)
 * [addFromURL](image_addFromURL)
+* [save](image_save)
 * [report](image_report)
 
 ### Tag

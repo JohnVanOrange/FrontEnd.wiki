@@ -16,3 +16,8 @@
 * [logout] (user_logout)
 * [current] (user_current)
 * [get] (user_get)
+
+### Theme
+
+* [get] (theme_get)
+* [set] (theme_set)

@@ -10,6 +10,7 @@
 * [get](tag_get)
 * [add](tag_add)
 * [suggest](tag_suggest)
+* [all](tag_all)
 
 ### User
 * [add] (user_add)

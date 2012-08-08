@@ -12,3 +12,5 @@
 |s | Save image (if logged in) |
 
 [API Information](wiki/API)
+
+[Exception Codes](wiki/Exception-Codes)

@@ -1,0 +1,6 @@
+* **200**  `Allowed exception`
+* **403**  `Image removed`
+* **404**  `No image results / No image given`
+* **999**  `Imgur API limits exceeded`
+* **1000** `Missing URL`
+* **1100** `Not a valid image`

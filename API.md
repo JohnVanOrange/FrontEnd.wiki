@@ -23,3 +23,7 @@
 
 * [get] (theme_get)
 * [set] (theme_set)
+
+### Report
+
+* [all] (report_all)

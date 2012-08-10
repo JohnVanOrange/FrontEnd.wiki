@@ -11,6 +11,7 @@
 |b | Brazzify image |
 |t | Toggle theme |
 |s | Save image (if logged in) |
+|r | Toogle auto refresh (if logged in) |
 
 [API Information](wiki/API)
 

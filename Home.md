@@ -9,6 +9,7 @@
 |left arrow | Go back in browser history |
 |right arrow | Go forward in browser history |
 |b | Brazzify image |
+|t | Toggle theme |
 |s | Save image (if logged in) |
 
 [API Information](wiki/API)

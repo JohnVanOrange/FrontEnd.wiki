@@ -24,6 +24,12 @@
 * [get] (theme_get)
 * [set] (theme_set)
 
+### Refresh
+
+* [get] (refresh_get)
+* [set] (refresh_set)
+* [remove] (refresh_remove)
+
 ### Report
 
 * [all] (report_all)

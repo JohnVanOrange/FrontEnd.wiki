@@ -5,6 +5,7 @@
 * [save](image_save)
 * [saved](image_saved)
 * [report](image_report)
+* [reported] (image_reported)
 
 ### Tag
 * [get](tag_get)

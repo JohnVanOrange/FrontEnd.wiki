@@ -33,3 +33,4 @@
 ### Report
 
 * [all] (report_all)
+* [get] (report_get)

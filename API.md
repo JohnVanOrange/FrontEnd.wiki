@@ -6,6 +6,8 @@
 * [saved](image_saved)
 * [report](image_report)
 * [reported] (image_reported)
+* [approve] (image_approve)
+* [remove] (image_remove)
 
 ### Tag
 * [get](tag_get)

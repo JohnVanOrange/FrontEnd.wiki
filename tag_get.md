@@ -11,6 +11,6 @@ search\_by _(optional)_
 
 ### Values:
 
-value - Currently the images numeric ID. Eventually will be changed to the 6-digit id. Also can accept a tag basename if the search_by parameter is set to basename
+value - The 6-digit UID for an image. Also can accept a tag basename if the search_by parameter is set to basename
 
-search\_by - Defaults to "image\_id". Other possible value is "basename"
+search\_by - Defaults to "image". Other possible value is "basename"

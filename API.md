@@ -7,6 +7,7 @@
 * [report](image_report)
 * [reported] (image_reported)
 * [approve] (image_approve)
+* [unapproved] (image_unapproved)
 * [remove] (image_remove)
 
 ### Tag

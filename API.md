@@ -15,6 +15,7 @@
 * [add](tag_add)
 * [suggest](tag_suggest)
 * [all](tag_all)
+* [top](tag_top)
 
 ### User
 * [add] (user_add)

@@ -9,6 +9,7 @@
 * [approve] (image_approve)
 * [unapproved] (image_unapproved)
 * [remove] (image_remove)
+* [stats] (image_stats)
 
 ### Tag
 * [get](tag_get)

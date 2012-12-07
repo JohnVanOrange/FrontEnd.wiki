@@ -9,7 +9,7 @@
 |left arrow | Go back in browser history |
 |right arrow | Go forward in browser history |
 |b | Brazzify image |
-|t | Toggle theme |
+|t | Add tag |
 |s | Save image (if logged in) |
 |r | Toogle auto refresh (if logged in) |
 

@@ -9,6 +9,7 @@
 |left arrow | Go back in browser history |
 |right arrow | Go forward in browser history |
 |t | Add tag |
+|r | Report image |
 |s | Save image (if logged in) |
 
 [API Information](wiki/API)

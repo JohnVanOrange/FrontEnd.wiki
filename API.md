@@ -3,8 +3,6 @@
 * [random](image_random)
 * [addFromURL](image_addFromURL)
 * [save](image_save)
-* [saved](image_saved)
-* [uploaded] (image_uploaded)
 * [report](image_report)
 * [reported] (image_reported)
 * [approve] (image_approve)
@@ -25,6 +23,8 @@
 * [logout] (user_logout)
 * [current] (user_current)
 * [get] (user_get)
+* [saved](user_saved)
+* [uploaded] (user_uploaded)
 
 ### Theme
 

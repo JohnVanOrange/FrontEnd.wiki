@@ -4,6 +4,7 @@
 * [addFromURL](image_addFromURL)
 * [save](image_save)
 * [saved](image_saved)
+* [uploaded] (image_uploaded)
 * [report](image_report)
 * [reported] (image_reported)
 * [approve] (image_approve)

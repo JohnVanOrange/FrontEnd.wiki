@@ -12,6 +12,6 @@
 |r | Report image |
 |s | Save image (if logged in) |
 
-[API Information](wiki/API)
+[API Docs](http://johnvanorange.com/docs)
 
 [Exception Codes](wiki/Exception-Codes)

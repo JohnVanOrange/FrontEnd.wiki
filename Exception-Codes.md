@@ -7,4 +7,5 @@
 * **1021** `Must be logged in to unsave image`
 * **1022** `Must be logged in to like image`
 * **1023** `Must be logged in to dislike image`
+* **1030** `Tag name can not be empty`
 * **1100** `Not a valid image`

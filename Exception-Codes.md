@@ -9,3 +9,4 @@
 * **1023** `Must be logged in to dislike image`
 * **1030** `Invalid tag name`
 * **1100** `Not a valid image`
+* **1200** `User not found`

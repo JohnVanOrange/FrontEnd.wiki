@@ -16,4 +16,4 @@
 
 [Exception Codes](wiki/Exception-Codes)
 
-[Translations]
+[i18n](wiki/i18n)

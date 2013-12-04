@@ -15,3 +15,5 @@
 [API Docs](http://johnvanorange.com/docs)
 
 [Exception Codes](wiki/Exception-Codes)
+
+[Translations]

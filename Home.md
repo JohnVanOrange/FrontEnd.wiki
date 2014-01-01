@@ -18,4 +18,4 @@
 
 [i18n](wiki/i18n)
 
-[Random Ideas]
+[Random Ideas](wiki/random)

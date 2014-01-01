@@ -17,3 +17,5 @@
 [Exception Codes](wiki/Exception-Codes)
 
 [i18n](wiki/i18n)
+
+[Random Ideas]

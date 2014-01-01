@@ -1,4 +1,4 @@
-## Better logic
+#### Better logic
 
 Remove exception handling and the JS argument from the API/call method.
 
